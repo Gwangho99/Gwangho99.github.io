@@ -11,8 +11,6 @@ I am a second-year MS student in Computer Science at Hanyang University, advised
 
 My research interests lie in the theoretical understanding of deep learning and generative models. Currently, I focus on memorization and generalization in diffusion models—specifically, how they learn from finite training data and generalize beyond the samples they have seen. Building on this understanding, I aim to develop reliable, efficient, and high-performance generative models across a range of domains.
 
-**I am actively looking for PhD positions for Fall 2027.**
-
 **Email:** [25ghkim@gmail.com](mailto:25ghkim@gmail.com) / [ggh1999@hanyang.ac.kr](mailto:ggh1999@hanyang.ac.kr)
 
 ## Selected Publications & Preprints
