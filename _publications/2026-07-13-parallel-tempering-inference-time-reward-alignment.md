@@ -5,8 +5,6 @@ category: conferences
 permalink: /publication/2026-07-13-parallel-tempering-inference-time-reward-alignment
 excerpt: ''
 summary: "A parallel-tempering initialization method that improves exploration of rare, high-reward modes in inference-time reward alignment."
-figure: "https://arxiv.org/html/2605.30991v1/x1.png"
-figure_alt: "Replica exchange between hot and cold sampling chains for reward-aware initialization"
 selected: false
 date: 2026-07-13
 venue: 'ICML 2026 Workshop on Structured Probabilistic Inference & Generative Modeling (SPIGM)'
