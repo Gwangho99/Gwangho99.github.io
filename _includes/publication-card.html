@@ -2,7 +2,14 @@
 <article class="publication-card">
   {% if paper.figure %}
   <a class="publication-card__figure" href="{{ paper.figure | escape }}" aria-label="View figure for {{ paper.title | escape }}">
+    {% if paper.figure_layout == "stacked-panels" %}
+    <span class="publication-card__panels" role="img" aria-label="{{ paper.figure_alt | escape }}">
+      <span class="publication-card__panel"><img src="{{ paper.figure | escape }}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span>
+      <span class="publication-card__panel publication-card__panel--right"><img src="{{ paper.figure | escape }}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span>
+    </span>
+    {% else %}
     <img src="{{ paper.figure | escape }}" alt="{{ paper.figure_alt | escape }}" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+    {% endif %}
   </a>
   {% endif %}
   <div class="publication-card__body">

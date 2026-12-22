@@ -45,7 +45,7 @@
 /* Publication cards on the homepage and publications archive. */
 .publication-card {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 1.1rem;
   margin: 1.25rem 0;
   padding-bottom: 1.15rem;
@@ -53,18 +53,35 @@
 }
 .publication-card:last-child { border-bottom: 0; }
 .publication-card__figure {
-  flex: 0 0 27%;
-  max-width: 210px;
+  flex: 0 0 30%;
+  max-width: 235px;
   display: block;
 }
 .publication-card__figure img {
   display: block;
   width: 100%;
   height: auto;
+  max-height: 190px;
   object-fit: contain;
   border-radius: 3px;
   background: #fff;
 }
+.publication-card__panels {
+  display: grid;
+  gap: 4px;
+}
+.publication-card__panel {
+  display: block;
+  overflow: hidden;
+  border-radius: 3px;
+}
+.publication-card__panel img {
+  width: 200%;
+  max-width: none;
+  max-height: none;
+  border-radius: 0;
+}
+.publication-card__panel--right img { margin-left: -100%; }
 .publication-card__body { flex: 1; min-width: 0; }
 .publication-card .publication-card__title {
   font-size: 1em;
@@ -83,6 +100,6 @@
   margin: .45em 0 0;
 }
 @media (max-width: 600px) {
-  .publication-card { flex-direction: column; gap: .65rem; }
+  .publication-card { flex-direction: column; align-items: flex-start; gap: .65rem; }
   .publication-card__figure { flex: auto; width: 100%; max-width: 280px; }
 }
