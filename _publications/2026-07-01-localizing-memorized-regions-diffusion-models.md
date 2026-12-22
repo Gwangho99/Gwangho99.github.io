@@ -4,6 +4,10 @@ collection: publications
 category: conferences
 permalink: /publication/2026-07-01-localizing-memorized-regions-diffusion-models
 excerpt: ''
+summary: "A geometric characterization of local memorization and a curvature-difference method for locating memorized regions in diffusion-generated images."
+figure: "https://arxiv.org/html/2605.26756v2/main_figure.png"
+figure_alt: "Qualitative comparison of localized memorization masks and curvature-difference scores"
+selected: true
 date: 2026-07-01
 venue: 'International Conference on Machine Learning (ICML 2026)'
 paperurl: 'https://arxiv.org/abs/2605.26756'

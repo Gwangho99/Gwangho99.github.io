@@ -15,13 +15,13 @@ My research interests lie in the theoretical understanding of deep learning and 
 
 ## Selected Publications & Preprints
 
-- [Memorization and Malign Generalization in Conditional Diffusion Models with Random Features](https://arxiv.org/abs/2610.11288)  
-  **Gwangho Kim**, Sungyoon Lee  
-  *Under review*  
-
-- [Localizing Memorized Regions in Diffusion Models via Coordinate-Wise Curvature Differences](https://arxiv.org/abs/2605.26756)  
-  **Gwangho Kim**, Sungyoon Lee  
-  *International Conference on Machine Learning (ICML 2026)*
+<div class="publication-list">
+{% for post in site.publications reversed %}
+{% if post.selected %}
+{% include publication-card.html paper=post %}
+{% endif %}
+{% endfor %}
+</div>
 
 ## Education
 

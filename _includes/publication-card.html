@@ -1,0 +1,14 @@
+{% assign paper = include.paper %}
+<article class="publication-card">
+  {% if paper.figure %}
+  <a class="publication-card__figure" href="{{ paper.figure | escape }}" aria-label="View figure for {{ paper.title | escape }}">
+    <img src="{{ paper.figure | escape }}" alt="{{ paper.figure_alt | escape }}" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+  </a>
+  {% endif %}
+  <div class="publication-card__body">
+    <h3 class="publication-card__title"><a href="{{ paper.paperurl | escape }}">{{ paper.title | escape }}</a></h3>
+    {% if paper.authors %}<p class="publication-card__authors">{{ paper.authors | escape | replace: "Gwangho Kim", "<strong>Gwangho Kim</strong>" }}</p>{% endif %}
+    {% if paper.status %}<p class="publication-card__venue"><em>{{ paper.status | escape }}</em></p>{% elsif paper.venue %}<p class="publication-card__venue"><em>{{ paper.venue | escape }}</em></p>{% endif %}
+    {% if paper.summary %}<p class="publication-card__summary">{{ paper.summary | escape }}</p>{% endif %}
+  </div>
+</article>
