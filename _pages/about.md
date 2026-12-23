@@ -13,6 +13,8 @@ My research centers on the theoretical understanding of deep learning and genera
 
 I am also interested in the following areas: Reward Alignment / Inference-Time Scaling / Reinforcement Learning / Diffusion Language Models / One-Step Generation / Optimal Transport / Reasoning / Multimodal Generation
 
+**I am actively looking for PhD positions for Fall 2027.**
+
 **Email:** [25ghkim@gmail.com](mailto:25ghkim@gmail.com) / [ggh1999@hanyang.ac.kr](mailto:ggh1999@hanyang.ac.kr)
 
 ## Selected Publications & Preprints
